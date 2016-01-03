@@ -13,7 +13,7 @@ What Works At The Moment - If you have a good connection or play it through LAN 
 
 > ### ogmp.de
 > ### ogmp.us
-_Go to [ogmp.net](ogmp.net) to see who is currently online on those servers._
+_Go to [ogmp.net](http://ogmp.net/) to see who is currently online on those servers._
 
 ## The combat works, Fighting, blocking, general chasing people.
 
