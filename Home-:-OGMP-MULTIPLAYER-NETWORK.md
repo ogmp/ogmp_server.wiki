@@ -4,7 +4,7 @@
 
 ## What you need to connect to a server
 * Overgrowth
-* ogmp mod // [Download](https://github.com/ogmp/ogmp_client) & Extract then place in Mods folder if not using Sum Launcher To download (MODS folder in Program files/Steam/steamapps/common/data/overgrowth or somewhere like that...)
+* ogmp mod // [Download](https://github.com/ogmp/ogmp_client) & Extract then place in Mods folder if not using Sum Launcher To install (MODS folder in Program files/Steam/steamapps/common/data/overgrowth or somewhere like that...)
 * An Address = "ogmp.de", "ogmp.us"
 
 > ### ogmp is a mod allowing you to connect to friends and other players on overgrowth. 
