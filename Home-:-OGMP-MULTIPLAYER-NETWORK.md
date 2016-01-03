@@ -8,14 +8,12 @@
 * ogmp mod // [Download](https://github.com/ogmp/ogmp_client) & Extract then place in Mods folder if not using Sum Launcher To download (MODS folder in Program files/Steam/steamapps/common/data/overgrowth or somewhere like that...)
 * An Address = "ogmp.de", "ogmp.us"
 
-ogmp_server is a mod allowing you to connect to friends and other players on overgrowth. If you are wanting to host your own ogmp server then you can either build the package on a linux based machine or download the following package and then just run it. 
-
-Type your machines IP into the server browser after hitting F12 to get it up, choose your username and characters and then it will join the server.
+> ### ogmp_server is a mod allowing you to connect to friends and other players on overgrowth. 
 
 What Works At The Moment - If you have a good connection or play it through LAN with friends it can be a great game and you can also connect to these addresses.
 
-### ogmp.de
-### ogmp.us
+> ### ogmp.de
+> ### ogmp.us
 _Go to [ogmp.net](ogmp.net) to see who is currently online on those servers._
 
 ## The combat works, Fighting, blocking, general chasing people.
